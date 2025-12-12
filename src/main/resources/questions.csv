@@ -1,0 +1,5 @@
+1;What is the capital of France?;SINGLE_CHOICE;Paris:true;London:false;Berlin:false;Madrid:false
+2;Which of these are programming languages?;MULTIPLE_CHOICE;Java:true;Python:true;HTML:false;C++:true
+3;Explain the concept of Object-Oriented Programming;FREE_ANSWER
+4;What is 2 + 2 * 2?;SINGLE_CHOICE;6:true;8:false;4:false;10:false
+5;Select valid Java access modifiers;MULTIPLE_CHOICE;public:true;private:true;protected:true;global:false
