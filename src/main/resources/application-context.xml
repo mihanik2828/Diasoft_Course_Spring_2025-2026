@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="csvResourcePath" class="java.lang.String">
+        <constructor-arg value="questions.csv"/>
+    </bean>
+
+    <!-- Утилиты -->
+    <bean id="csvParser" class="com.example.diasoft_course_spring.util.CsvParser"/>
+
+    <bean id="consoleUtil" class="com.example.diasoft_course_spring.util.ConsoleUtil"/>
+
+    <!-- DAO -->
+    <bean id="questionDao" class="com.example.diasoft_course_spring.dao.CsvQuestionDao">
+        <constructor-arg ref="csvParser"/>
+        <constructor-arg ref="csvResourcePath"/>
+    </bean>
+
+    <!-- Сервисы -->
+    <bean id="questionService" class="com.example.diasoft_course_spring.service.impl.QuestionServiceImpl">
+        <constructor-arg ref="questionDao"/>
+        <constructor-arg ref="consoleUtil"/>
+    </bean>
+
+    <bean id="testService" class="com.example.diasoft_course_spring.service.impl.ConsoleTestServiceImpl">
+        <constructor-arg ref="questionService"/>
+        <constructor-arg ref="consoleUtil"/>
+    </bean>
+
+</beans>
