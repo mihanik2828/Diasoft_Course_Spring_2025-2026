@@ -4,7 +4,6 @@
        xsi:schemaLocation="http://www.springframework.org/schema/beans
            http://www.springframework.org/schema/beans/spring-beans.xsd">
 
-    <!-- Захардкоженное имя CSV файла -->
     <bean id="csvResourcePath" class="java.lang.String">
         <constructor-arg value="questions.csv"/>
     </bean>

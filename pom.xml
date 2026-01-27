@@ -132,7 +132,7 @@
                 <configuration>
                     <archive>
                         <manifest>
-                            <mainClass>com.example.studenttesting.Main</mainClass>
+                            <mainClass>com.example.diasoft_course_spring.DiasoftCourseSpringApplication</mainClass>
                         </manifest>
                     </archive>
                     <descriptorRefs>
