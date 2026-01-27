@@ -13,8 +13,6 @@ public class Question {
     private final QuestionType type;
     private final List<Answer> answers;
 
-//    public List<Answer> getAnswers() { return Collections.unmodifiableList(answers); }
-
     public boolean hasAnswers() {
         return !answers.isEmpty();
     }
